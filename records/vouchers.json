@@ -1,0 +1,27 @@
+[
+  {
+    "id": "west-old",
+    "employer": "west",
+    "name_hint": "陈师傅",
+    "issue": 7,
+    "replaced_by": "west-new"
+  },
+  {
+    "id": "west-new",
+    "employer": "west",
+    "name_hint": "陈师傅",
+    "issue": 9
+  },
+  {
+    "id": "east-5",
+    "employer": "east",
+    "name_hint": "老陈",
+    "issue": 8
+  },
+  {
+    "id": "east-same-name",
+    "employer": "east",
+    "name_hint": "陈师傅",
+    "issue": 8
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "visit-3",
+    "person": "worker-16",
+    "vouchers": [
+      "west-new",
+      "east-5"
+    ],
+    "valid_until": 30
+  },
+  {
+    "id": "visit-other",
+    "person": "worker-17",
+    "vouchers": [
+      "east-same-name"
+    ],
+    "valid_until": 30
+  }
+]

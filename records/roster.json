@@ -1,0 +1,47 @@
+[
+  {
+    "id": "west-a",
+    "employer": "west",
+    "site": "shed1",
+    "voucher": "west-new",
+    "shift": [
+      45,
+      65
+    ],
+    "role": "watch"
+  },
+  {
+    "id": "east-a",
+    "employer": "east",
+    "site": "shed2",
+    "voucher": "east-5",
+    "shift": [
+      55,
+      72
+    ],
+    "role": "feed"
+  },
+  {
+    "id": "east-b",
+    "amends": "east-a",
+    "employer": "east",
+    "site": "shed2",
+    "voucher": "east-5",
+    "shift": [
+      65,
+      82
+    ],
+    "role": "feed"
+  },
+  {
+    "id": "east-c",
+    "employer": "east",
+    "site": "shed2",
+    "voucher": "east-same-name",
+    "shift": [
+      55,
+      72
+    ],
+    "role": "feed"
+  }
+]
